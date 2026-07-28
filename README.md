@@ -1,1 +1,3 @@
-# longitudinal-transcriptomics-DGF-kidney-transplant
+# Longitudinal Transcriptomic Analysis of Peripheral Blood and Renal Biopsies in Delayed Graft Function After Kidney Transplantation
+
+This repository contains the analysis code for the master's dissertation project conducted at the Malone Lab, St. Vincent's University Hospital, University College Dublin. The project integrates peripheral blood bulk RNA-sequencing and single-cell RNA-sequencing of renal allograft biopsies to characterise the transcriptomic landscape of delayed graft function (DGF) following donation after circulatory death (DCD) kidney transplantation. Mosaic loss of the Y chromosome (LOY) is additionally explored in both datasets as a candidate biological modifier of graft outcomes.
